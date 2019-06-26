@@ -1045,11 +1045,15 @@ $([$('#thatButton'), $('#thisButton')]).hideObjectSequence({fade:true, timing:25
 -----------------------------------------------------------------------------------
 ## $.hasAttr();
 Aric edited this page on Sep 1, 2014 · 2 revisions
+
 <pre>
+
 $(element).hasAttr('someAttribute'); => true/false
 
 $(element).hasAttr('someAttribute', 'value'); => Returns String value or false. 
+
 </pre>
+
 -----------------------------------------------------------------------------------
 ## $.createObject({});
 Aricwithana edited this page on Nov 29, 2014 · 3 revisions
@@ -1063,6 +1067,7 @@ The $.fn create call has an optional appendTo and timing parameters along with a
 Just pass an element definition or an array of definitions.
 
 <pre>
+
 //Basic Usage
 $({definition}).createObject({appendTo:string, timing:250, success:function(){}}
 $([{definition}, {definition}, {definition}]).createObject({appendTo:string, timing:250, success:function(){}}
@@ -1108,7 +1113,9 @@ LCARS.valueSlider.create = function(args){
 
 //Create Custom Object
 $({type:'valueSlider', id:'elementID', appendTo:'body', label:'Text', color:'blue', value:53}).createObject({});
+
 </pre>
+
 -----------------------------------------------------------------------------------
 ## Info: Color
 Aric edited this page on Oct 1, 2016 · 6 revisions
@@ -1126,6 +1133,7 @@ There is an optional color theme provided width the SDK called the USS Not Affil
 Provided within the API is the function call LCARS.colorGen and LCARS.colorGroupGen which, when passed an array of color values and will return a random color from the array. LCARS.colorGroupGen requires the color array and number of colors requested in an returned array.
 
 <pre>
+
 /* Default Color CSS within lcarssdk.css */
 [class*="bg-"],
 [class*="bg-"] > *:not([class*="bg-"]){
@@ -1169,7 +1177,9 @@ $(element).objecSettings({color:null}); => Remove
 
 LCARS.colorGen(['bg-blue-1', 'bg-green-3', 'bg-green-2', 'bg-blue-4']); => Returns a single string selection from passed array.
 LCARS.colorGenGroup(['bg-blue-1', 'bg-green-3', 'bg-green-2', 'bg-blue-4'], 2); => Returns an array with a selection of colors matching the passed amount. ex: ['bg-green-3', 'bg-blue-4']
+
 </pre>
+
 -----------------------------------------------------------------------------------
 ## Info: LCARS.fn
 Aric edited this page on Sep 11, 2016 · 6 revisions
