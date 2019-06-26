@@ -1179,7 +1179,7 @@ LCARS.colorGen(['bg-blue-1', 'bg-green-3', 'bg-green-2', 'bg-blue-4']); => Retur
 LCARS.colorGenGroup(['bg-blue-1', 'bg-green-3', 'bg-green-2', 'bg-blue-4'], 2); => Returns an array with a selection of colors matching the passed amount. ex: ['bg-green-3', 'bg-blue-4']
 
 </pre>
-
+</pre>
 -----------------------------------------------------------------------------------
 ## Info: LCARS.fn
 Aric edited this page on Sep 11, 2016 · 6 revisions
