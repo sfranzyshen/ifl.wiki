@@ -934,7 +934,7 @@ LCARS element animations tend to follow a sequential pattern as elements are rem
 
 The SDK provides a simple call that will sequentially hide elements and then remove them in the order presented. If selectors are used, elements will be removed in the order that they appear in the DOM. If the passed elements are sent as an object array, they will be removed in the order they are passed.
 
-</pre>
+<pre>
 $(element).removeObject(success);
 
 $(elements).removeObject(success); => Remove multiple objects at the same time.
@@ -1061,6 +1061,7 @@ The call directly interacts with the LCARS.create API. The 'type' key of a defin
 The $.fn create call has an optional appendTo and timing parameters along with a success call. AppendTo parameter overrides any appendTo setting on an elements definition and applies to all elements created with that call. The success call triggers after all elements passed are generated. The timing parameter allows for adding a delay to the success call, set in milliseconds.
 
 Just pass an element definition or an array of definitions.
+
 <pre>
 //Basic Usage
 $({definition}).createObject({appendTo:string, timing:250, success:function(){}}
@@ -1123,6 +1124,7 @@ Color sets should be the last thing in a projects CSS file mainly to ensure prop
 There is an optional color theme provided width the SDK called the USS Not Affiliated, Aricwithana's personal color theme. The theme utilizes eight primary colors (blue/green palette), and a couple of specific red and grey accessory colors. Also included is a red alert variant when the class 'red-alert' is applied to the top most level of the interface.
 
 Provided within the API is the function call LCARS.colorGen and LCARS.colorGroupGen which, when passed an array of color values and will return a random color from the array. LCARS.colorGroupGen requires the color array and number of colors requested in an returned array.
+
 <pre>
 /* Default Color CSS within lcarssdk.css */
 [class*="bg-"],
@@ -1179,6 +1181,7 @@ Objects settings can be redefined to allow for custom settings for 3rd party pro
 The most important part of the LCARS function expression is the creation calls. The 'type' variable of a definition references the specific create function. The SDK provides the base elements the LCARS methodology utilizes. Extend the create ability for new elements and full fledged widgets!
 
 Every create function should return the created element, same with the settings.
+
 <pre>
 //Refer to the file, lcarssdk.js for more detailed examples.
 
